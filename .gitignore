@@ -1,0 +1,28 @@
+# Private or real input data
+*.xlsx
+*.xls
+*.csv
+!data/*.csv
+
+# Generated figures and derived outputs
+outputs/*
+!outputs/.gitkeep
+
+# Python cache and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local agent / project handover files
+.agents/
+.codex/
+AGENTS.md
+handover.md
+TODO.md
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
